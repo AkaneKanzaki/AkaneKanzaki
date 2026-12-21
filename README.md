@@ -1,6 +1,6 @@
 # Hi, I'm Rizky
 I am a Software Engineer from Indonesia, specialized in mobile development and scalable software solutions.
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=AkaneKanzaki&size=compact)
+![GitHub Stats Card](stats.svg)
 
-![Top Languages](https://ghstats.dev/api/langs?username=AkaneKanzaki)
+![Top Languages](languages.svg)
