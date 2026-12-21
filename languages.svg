@@ -16,7 +16,7 @@
 <text x="54" y="89" font-size="12" font-weight="500">PHP</text>
 <rect x="178" y="80" width="274" height="3" fill="#30363d"/>
 <rect x="178" y="80" width="116.26" height="3" fill="#c9a76d"/>
-<text x="538" y="89" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" fill="#8b949e">17.2%</text>
+<text x="538" y="89" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" fill="#8b949e">17.1%</text>
 <text x="22" y="112" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" fill="#8b949e">03</text>
 <text x="54" y="112" font-size="12" font-weight="500">Rust</text>
 <rect x="178" y="103" width="274" height="3" fill="#30363d"/>
