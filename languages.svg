@@ -15,22 +15,22 @@
 <text x="22" y="89" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" fill="#8b949e">02</text>
 <text x="54" y="89" font-size="12" font-weight="500">PHP</text>
 <rect x="178" y="80" width="274" height="3" fill="#30363d"/>
-<rect x="178" y="80" width="116.65" height="3" fill="#c9a76d"/>
+<rect x="178" y="80" width="116.26" height="3" fill="#c9a76d"/>
 <text x="538" y="89" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" fill="#8b949e">17.2%</text>
 <text x="22" y="112" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" fill="#8b949e">03</text>
 <text x="54" y="112" font-size="12" font-weight="500">Rust</text>
 <rect x="178" y="103" width="274" height="3" fill="#30363d"/>
-<rect x="178" y="103" width="111.91" height="3" fill="#e8a17d"/>
+<rect x="178" y="103" width="111.64" height="3" fill="#e8a17d"/>
 <text x="538" y="112" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" fill="#8b949e">16.5%</text>
 <text x="22" y="135" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" fill="#8b949e">04</text>
 <text x="54" y="135" font-size="12" font-weight="500">TypeScript</text>
 <rect x="178" y="126" width="274" height="3" fill="#30363d"/>
-<rect x="178" y="126" width="84.10" height="3" fill="#82aafa"/>
+<rect x="178" y="126" width="84.25" height="3" fill="#82aafa"/>
 <text x="538" y="135" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" fill="#8b949e">12.4%</text>
 <text x="22" y="158" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" fill="#8b949e">05</text>
 <text x="54" y="158" font-size="12" font-weight="500">CSS</text>
 <rect x="178" y="149" width="274" height="3" fill="#30363d"/>
-<rect x="178" y="149" width="24.42" height="3" fill="#a8bdde"/>
+<rect x="178" y="149" width="24.38" height="3" fill="#a8bdde"/>
 <text x="538" y="158" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" fill="#8b949e">3.6%</text>
 <line x1="22" y1="185" x2="538" y2="185" stroke="#30363d"/>
 <text x="22" y="201" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" fill="#8b949e">LANGUAGES  /  PUBLIC, NON-FORK REPOSITORIES</text>
