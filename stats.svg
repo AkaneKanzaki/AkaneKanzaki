@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="215" viewBox="0 0 560 215" role="img" aria-labelledby="title description">
+<title id="title">AkaneKanzaki&#x27;s GitHub stats</title>
+<desc id="description">9 public repositories, 5 stars, 11 followers, 9 following</desc>
+<rect x="0.5" y="0.5" width="559" height="214" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="5" height="214" fill="#f78166"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#e6edf3">
+<text x="22" y="27" font-size="10" font-weight="600" letter-spacing="1.4" fill="#8b949e">RIZKY  /  ENGINEERING LOG</text>
+<text x="538" y="27" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" letter-spacing=".7" fill="#8b949e">PUBLIC PROFILE / AKANEKANZAKI</text>
+<line x1="22" y1="39" x2="538" y2="39" stroke="#30363d"/>
+<rect x="22" y="51" width="250" height="58" fill="#161b22" stroke="#30363d"/>
+<text x="36" y="69" font-size="9" font-weight="600" letter-spacing="1" fill="#8b949e">PUBLIC REPOSITORIES</text>
+<text x="36" y="98" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="25" font-weight="600" fill="#f0f6fc">9</text>
+<rect x="242" y="93" width="16" height="2" fill="#f78166"/>
+<rect x="286" y="51" width="250" height="58" fill="#161b22" stroke="#30363d"/>
+<text x="300" y="69" font-size="9" font-weight="600" letter-spacing="1" fill="#8b949e">STARS EARNED</text>
+<text x="300" y="98" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="25" font-weight="600" fill="#f0f6fc">5</text>
+<rect x="506" y="93" width="16" height="2" fill="#f78166"/>
+<rect x="22" y="117" width="250" height="58" fill="#161b22" stroke="#30363d"/>
+<text x="36" y="135" font-size="9" font-weight="600" letter-spacing="1" fill="#8b949e">FOLLOWERS</text>
+<text x="36" y="164" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="25" font-weight="600" fill="#f0f6fc">11</text>
+<rect x="242" y="159" width="16" height="2" fill="#f78166"/>
+<rect x="286" y="117" width="250" height="58" fill="#161b22" stroke="#30363d"/>
+<text x="300" y="135" font-size="9" font-weight="600" letter-spacing="1" fill="#8b949e">FOLLOWING</text>
+<text x="300" y="164" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="25" font-weight="600" fill="#f0f6fc">9</text>
+<rect x="506" y="159" width="16" height="2" fill="#f78166"/>
+<line x1="22" y1="185" x2="538" y2="185" stroke="#30363d"/>
+<text x="22" y="201" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" fill="#8b949e">SOURCE  /  GITHUB PUBLIC API</text>
+<text x="538" y="201" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9" fill="#8b949e">UPDATED  /  2026.12.21</text>
+</g>
+</svg>
